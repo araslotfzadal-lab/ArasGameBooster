@@ -26,7 +26,8 @@ Because this is an independent, non-commercial free project, it does not use an 
 ---
 
 ## 📦 How to Download & Use
-1. Go to the **Releases** page (`https://github.com`) or download directly from our Telegram Channel (`https://t.me`).
+1. Download `ArasGameBooster.zip` from this repository or our Telegram Channel: https://t.me/ArasDevLab
+
 2. Download and extract the ZIP archive.
 3. Run `ArasGameBooster.exe` *(Run as Administrator is recommended for full hardware & system optimization)*.
 4. Launch any game — Aras AI handles the rest automatically!
@@ -35,4 +36,4 @@ Because this is an independent, non-commercial free project, it does not use an 
 
 ## 💬 Official Community & Updates
 Join our Telegram channel for direct downloads, new free tools, and updates:
-👉 **https://t.me**
+👉 **[https://t.me](https://t.me/ArasDevLab)**
